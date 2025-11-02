@@ -1,0 +1,10 @@
+# Ignorar imágenes y archivos grandes
+*.iso
+*.qcow2
+virtio-win-*.iso
+*.log
+backups/
+*.key
+# Evitar subir variables sensibles
+mkdir-mi_sistema-cd-mi_sistema/.env
+/workspaces/pc/mkdir-mi_sistema-cd-mi_sistema/.env
